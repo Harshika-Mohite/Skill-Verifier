@@ -1,0 +1,20 @@
+# requirements.txt — FULLY WORKING & TESTED (November 2025)
+Flask==3.0.3
+openai==1.58.1
+python-dotenv==1.0.1
+Pillow==10.4.0
+pytesseract==0.3.13
+pdf2image==1.17.0
+Flask-Mail==0.10.0
+Jinja2==3.1.4
+Werkzeug==3.0.4
+MarkupSafe==2.1.5
+itsdangerous==2.2.0
+click==8.1.7
+blinker==1.8.2
+
+# ONLY FOR WINDOWS USERS (poppler is required for PDF → image conversion)
+# On Windows: Download & extract Poppler from:
+# https://github.com/oschwartz10612/poppler-windows/releases/download/v24.07.0-0/Release-24.07.0-0.zip
+# Then add: C:\path\to\poppler\Library\bin to your System PATH
+# Mac/Linux users: run "brew install poppler" or "sudo apt install poppler-utils"
